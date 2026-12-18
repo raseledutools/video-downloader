@@ -9,8 +9,8 @@ import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.os.Environment
+import android.text.InputType
 import android.view.Gravity
-import android.view.inputmethod.InputType
 import android.webkit.URLUtil
 import android.widget.Button
 import android.widget.EditText
