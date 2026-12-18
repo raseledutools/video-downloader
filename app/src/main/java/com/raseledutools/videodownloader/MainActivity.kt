@@ -72,9 +72,9 @@ class MainActivity : Activity() {
 
     private fun startFromInput() {
         val url = urlInput.text.toString().trim()
-        val uri = runCatching { Uri.parse(url) }.getOrNull()
-        if (!URLUtil.isValidUrl(url) || uri?.host.isNullOrBlank() ||
-            uri?.scheme?.lowercase() !in setOf("http", "https")
+        val uri = Uri.parse(url)
+        if (!URLUtil.isValidUrl(url) || uri.host.isNullOrBlank() ||
+            uri.scheme?.lowercase() !in setOf("http", "https")
         ) {
             status.text = "Enter a valid direct HTTP(S) video URL. Webpage links are not supported."
             return
